@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "a9fd8dc0b7c17c0b4dafb962eec0d274381ba64325e74ef95c16a12d50e5887b",
+    "report.md": "c9239437830fe61662f48d21f355836c12156e9758f5eb35f5ce4cbd74424da3",
+    "run.json": "7062a898b39e741be2b51e0e5c790ffe9bcd820dc000f314da732d3147476ae2",
+    "verify_offline.py": "ad3431f6772fd78a901046c924110703bf08bd4add14bd07f2b384dc43789413"
+  },
+  "schema": "cain42.a75.benchevidence.bundle.v1",
+  "sku": "CAIN-A75-056",
+  "verify": "python3 verify_offline.py run.json --pinned-key POGikNM60jWUTaMMi5+r7w6WBAaiYm0dSKygmjh0ljw="
+}

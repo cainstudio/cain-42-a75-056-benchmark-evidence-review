@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 19977,
+      "sha256": "828ccdc4ada510d27492833bb4f82b2db3ae6299287e342b7f5968815802c1d4"
+    },
+    "report.md": {
+      "bytes": 2269,
+      "sha256": "c2aa221a15855b3d26d5721d42838f86aecaff9a61eb85e6aeccfff0b626313a"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "bench_evidence",
+  "engine_module": "cain_a75_engines/benchevidence/engine.py",
+  "name": "Benchmark Evidence Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-056",
+  "status": "DELIVERABLE"
+}
